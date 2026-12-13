@@ -72,9 +72,10 @@ Three screenshots were collected during the troubleshooting process:
 
 | Evidence | Description |
 |---|---|
-| Screenshot 01 | Security Policy installation failure and missing URL Filtering blade error. |
-| Screenshot 02 | URL Filtering blade activation on the Security Gateway. |
-| Screenshot 03 | Successful Security Policy installation after remediation. |
+| ![Policy Installation Failure](evidence/01-installation-failure.png) | Security Policy installation failure and missing URL Filtering blade error. |
+| ![URL Filtering Activation](evidence/02-url-filtering-activation.png) | URL Filtering blade activation on the Security Gateway. |
+| ![Successful Policy Installation](evidence/03-installation-success.png) | Successful Security Policy installation after remediation. |
+[Browse all evidence](evidence/)
 
 ## 8. Lessons Learned
 
